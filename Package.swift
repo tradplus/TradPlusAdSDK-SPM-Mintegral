@@ -16,7 +16,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git",
-            .exact("15.20.0")
+            .exact("15.20.1")
         ),
         .package(
             url: "https://github.com/Mintegral-official/MintegralAdSDK-Swift-Package.git",
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TPMintegralAdapter",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Mintegral/releases/download/15.20.0/TPMintegralAdapter-15.20.0.xcframework.zip",
-            checksum: "d540a8303ebe393a7fa76b9182d4873d7f445d2adc53c30153d9f0ed511ff57c"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Mintegral/releases/download/15.20.1/TPMintegralAdapter-15.20.1.xcframework.zip",
+            checksum: "12cf8b63646e11c7a3dcaf87f68f9c0c36c137fffc206e2bf13e45d52f49ad11"
         ),
     ]
 )
