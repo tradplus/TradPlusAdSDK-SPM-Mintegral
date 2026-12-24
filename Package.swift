@@ -5,7 +5,7 @@ import PackageDescription
 let package = Package(
     name: "TradPlusMintegralAdapter",
     platforms: [
-        .iOS(.v12),
+        .iOS(.v13),
     ],
     products: [
         .library(
@@ -16,11 +16,11 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git",
-            .exact("15.20.1")
+            .upToNextMinor(from: "15.21.0")
         ),
         .package(
             url: "https://github.com/Mintegral-official/MintegralAdSDK-Swift-Package.git",
-            .exact("8.1.8")
+            .exact("8.1.9")
         ),
     ],
     targets: [
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TPMintegralAdapter",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Mintegral/releases/download/15.20.1/TPMintegralAdapter-15.20.1.xcframework.zip",
-            checksum: "12cf8b63646e11c7a3dcaf87f68f9c0c36c137fffc206e2bf13e45d52f49ad11"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Mintegral/releases/download/15.21.0/TPMintegralAdapter-15.21.0.xcframework.zip",
+            checksum: "b9fec710a4478ab18607f651bf3399e59bdcb94247bda8c29a1fb3db842979b6"
         ),
     ]
 )
